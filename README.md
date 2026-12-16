@@ -11,7 +11,7 @@ Sitio estático unificado (HTML/CSS/JS a mano), armado el 16-dic-2026 a partir d
 | `/landingpage/` | Redirige a `/` conservando `?utm_...` |
 
 - `comun/sitio.css`: pie y menú comunes a todas las páginas.
-- Agenda: las páginas llaman a `/crm/agenda-publica.php`. En un hosting con PHP, `crm/agenda-publica.php` reenvía las citas al CRM de Hostinger. En hosting estático la agenda muestra el aviso de WhatsApp/Instagram.
+- Agenda: las páginas llaman a `/crm/agenda-publica.php`; en Vercel `vercel.json` lo envía a `api/agenda.js`, que reenvía las citas al CRM de Hostinger (`_herramientas/agenda-publica.php` es la versión PHP para un hosting con PHP).
 - `_herramientas/build.py`: script que generó este sitio desde la copia original.
 
 Pendiente: 12 imágenes `paginaweb/img/modelos/*.webp` que la copia del 7-dic no capturó.

@@ -1,0 +1,7 @@
+{
+  "cleanUrls": false,
+  "trailingSlash": true,
+  "rewrites": [
+    { "source": "/crm/agenda-publica.php", "destination": "/api/agenda" }
+  ]
+}
