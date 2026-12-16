@@ -69,8 +69,11 @@ def f_bv(s):
     return s
 edit(f'{OUT}/bienvenida/index.html', '/bienvenida/', f_bv)
 
-# /landingpage/ -> / (los anuncios viejos siguen funcionando, conservando ?utm)
-open(f'{OUT}/landingpage/index.html', 'w', encoding='utf8').write('''<!doctype html><html lang="es"><head><meta charset="utf-8"><title>Optilux Consulting</title>
+# /landingpage/: misma página que el inicio, con rutas absolutas a /assets/
+_lp = open(f'{OUT}/index.html', encoding='utf8').read()
+_lp = re.sub(r'(src|href)="assets/', r'\1="/assets/', _lp)
+open(f'{OUT}/landingpage/index.html', 'w', encoding='utf8').write(_lp)
+_OLD_REDIRECT = ('''<!doctype html><html lang="es"><head><meta charset="utf-8"><title>Optilux Consulting</title>
 <meta name="robots" content="noindex"><link rel="canonical" href="/">
 <script>location.replace('/'+location.search+location.hash);</script>
 <meta http-equiv="refresh" content="0;url=/"></head><body><a href="/">Ir a Optilux Consulting</a></body></html>''')
