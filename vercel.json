@@ -2,6 +2,16 @@
   "cleanUrls": false,
   "trailingSlash": true,
   "rewrites": [
-    { "source": "/crm/agenda-publica.php", "destination": "/api/agenda" }
+    {
+      "source": "/crm/agenda-publica.php",
+      "destination": "/api/agenda"
+    }
+  ],
+  "redirects": [
+    {
+      "source": "/clientes/:path*",
+      "destination": "/",
+      "permanent": false
+    }
   ]
 }
