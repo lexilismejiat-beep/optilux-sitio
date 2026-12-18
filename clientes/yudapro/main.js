@@ -1,18 +1,10 @@
-/* YudaPro Cleaning · interacción, idioma y formulario */
+/* YudaPro Cleaning · interacción, idioma y WhatsApp */
 (function () {
   "use strict";
 
   /* ---------- Configuración ----------
-     Para que el formulario cree el prospecto en el CRM de Optilux, pon aquí la URL de
-     /api/leads del CRM y su clave (Ajustes del CRM, "leads_clave").
-     Ejemplo: endpoint: "https://crm.optilux.example/api/leads", clave: "xxxx".
-     Mientras esté vacío, el formulario abre un mensaje de texto al número del negocio. */
-  var CONFIG = {
-    endpoint: "",
-    clave: "",
-    telefono: "+18134605402",
-    negocio: "YudaPro Cleaning"
-  };
+     Todas las cotizaciones van a WhatsApp con un mensaje ya escrito. */
+  var CONFIG = { whatsapp: "18134605402" };
 
   var doc = document.documentElement;
   doc.classList.add("js");
@@ -69,8 +61,8 @@
     whyText: "We don't sell cleaning. We give you back time with your family: a slow dinner, a long chat after the meal and a free Sunday.",
     whySign: "You enjoy your family. We take care of the cleaning.",
     howH2: "Book your cleaning in three steps",
-    p1t: "Call us or leave your details",
-    p1d: "By phone or with the form on this page. We answer in English or Spanish.",
+    p1t: "Message us on WhatsApp or call",
+    p1d: "One message is enough. We answer in English or Spanish.",
     p2t: "Get your quote",
     p2d: "Tell us which spaces you want cleaned and for what date, and we give you the price before we start.",
     p3t: "We arrive, clean, and you rest",
@@ -93,31 +85,23 @@
     zoneText: "We clean homes, apartments and offices in Tampa and nearby areas. Not sure if we reach your area? Just ask.",
     zoneCta: "Ask about my area",
     quoteH2: "Get your cleaning quote",
-    quoteLead: "Leave your details and we'll call you. If you'd rather talk now, give us a call.",
+    quoteLead: "Message us on WhatsApp and we'll get back to you. If you'd rather talk now, give us a call.",
     quoteArea: "Tampa, FL and nearby areas",
-    fNombre: "Name",
-    fTel: "Phone",
-    fServicio: "Service",
-    fMsg: "Tell us a little (optional)",
-    fSend: "Send my details",
-    eNombre: "Please write your name.",
-    eTel: "Please write a 10-digit phone number.",
     footLine: "House, office and move-out cleaning in Tampa, FL and nearby areas.",
     barLabel: "Quick contact",
     title: "YudaPro Cleaning · House and office cleaning in Tampa",
-    okSent: "Thanks! We got your details and will call you soon.",
-    okSms: "We opened a text message with your details. Just hit send.",
-    errSend: "We couldn't send it. Please call us at (813) 460-5402.",
-    smsHead: "Hi YudaPro, I'd like a cleaning quote."
+    waH3: "Get a quote on WhatsApp",
+    waLead: "Tap the service you need and WhatsApp opens with the message ready. Just hit send.",
+    waBtn: "Open WhatsApp",
+    waHead: "Hi YudaPro, I'd like a cleaning quote.",
+    waFor: "Service:"
   };
   var ES_EXTRA = {
     menuClose: "Cerrar menú",
     videoPlay: "Reproducir video",
     title: document.title,
-    okSent: "¡Gracias! Recibimos tus datos y te llamamos pronto.",
-    okSms: "Abrimos un mensaje de texto con tus datos. Solo dale enviar.",
-    errSend: "No se pudo enviar. Llámanos al (813) 460-5402.",
-    smsHead: "Hola YudaPro, quiero una cotización de limpieza."
+    waHead: "Hola YudaPro, quiero una cotización de limpieza.",
+    waFor: "Servicio:"
   };
 
   // Guarda los textos originales en español
@@ -149,6 +133,7 @@
     });
     splitWords();
     syncMenuLabel();
+    syncWa();
     try { localStorage.setItem("yp-lang", lang); } catch (e) {}
   }
 
@@ -205,11 +190,15 @@
   menu.addEventListener("click", function (e) { if (e.target.closest("a")) setMenu(false); });
   document.addEventListener("keydown", function (e) { if (e.key === "Escape" && !menu.hidden) { setMenu(false); menuBtn.focus(); } });
 
-  /* ---------- Las tarjetas de servicio preseleccionan el formulario ---------- */
-  var select = document.getElementById("f-servicio");
-  document.querySelectorAll("[data-servicio]").forEach(function (a) {
-    a.addEventListener("click", function () { select.value = a.dataset.servicio; });
-  });
+  /* ---------- Enlaces de WhatsApp (mensaje en el idioma de la página) ---------- */
+  var SRV = { regular: "s1t", profunda: "s2t", fiesta: "s3t", mudanza: "s4t", oficina: "s5t" };
+  function syncWa() {
+    document.querySelectorAll("[data-wa]").forEach(function (a) {
+      var k = SRV[a.dataset.wa];
+      var msg = t("waHead") + (k ? "\n" + t("waFor") + " " + t(k) : "");
+      a.href = "https://wa.me/" + CONFIG.whatsapp + "?text=" + encodeURIComponent(msg);
+    });
+  }
 
   /* ---------- Video del celular ---------- */
   var phone = document.getElementById("phone");
@@ -235,54 +224,6 @@
       }, { threshold: 0.25 }).observe(video);
     }
   }
-
-  /* ---------- Formulario ---------- */
-  var form = document.getElementById("form");
-  var status = form.querySelector(".form__status");
-  function fieldErr(name, on) {
-    var el = form.querySelector('[name="' + name + '"]').closest(".field");
-    el.classList.toggle("has-err", on);
-    form.querySelector('[name="' + name + '"]').setAttribute("aria-invalid", String(on));
-  }
-  form.addEventListener("submit", function (e) {
-    e.preventDefault();
-    status.className = "form__status"; status.textContent = "";
-    var d = Object.fromEntries(new FormData(form).entries());
-    var okName = (d.nombre || "").trim().length > 1;
-    var digits = (d.telefono || "").replace(/\D/g, "");
-    var okTel = digits.length === 10 || (digits.length === 11 && digits[0] === "1");
-    fieldErr("nombre", !okName); fieldErr("telefono", !okTel);
-    if (!okName) { form.nombre.focus(); return; }
-    if (!okTel) { form.telefono.focus(); return; }
-    if (d.web_url) return; // trampa para bots
-
-    var servicio = select.options[select.selectedIndex].textContent.trim();
-    if (CONFIG.endpoint && CONFIG.clave) {
-      var btn = form.querySelector("button[type=submit]"); btn.disabled = true;
-      fetch(CONFIG.endpoint + "?k=" + encodeURIComponent(CONFIG.clave), {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({
-          nombre: d.nombre, telefono: d.telefono, negocio: CONFIG.negocio, ciudad: "Tampa, FL",
-          mensaje: "Servicio: " + servicio + (d.mensaje ? "\n" + d.mensaje : "") + "\nIdioma: " + lang,
-          pagina: "Web YudaPro"
-        })
-      }).then(function (r) { return r.json(); }).then(function (r) {
-        if (!r.ok) throw new Error(r.error);
-        form.reset(); status.className = "form__status ok"; status.textContent = t("okSent");
-      }).catch(function () {
-        status.className = "form__status err"; status.textContent = t("errSend");
-      }).finally(function () { btn.disabled = false; });
-      return;
-    }
-    // Sin CRM conectado: abre un SMS con los datos al número del negocio
-    var body = t("smsHead") + "\n" + d.nombre + " · " + d.telefono + "\n" + servicio + (d.mensaje ? "\n" + d.mensaje : "");
-    location.href = "sms:" + CONFIG.telefono + "?&body=" + encodeURIComponent(body);
-    status.className = "form__status ok"; status.textContent = t("okSms");
-  });
-  ["nombre", "telefono"].forEach(function (n) {
-    form[n].addEventListener("input", function () { fieldErr(n, false); });
-  });
 
   /* ---------- Arranque ---------- */
   var q = new URLSearchParams(location.search).get("lang");
