@@ -5,18 +5,17 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Maydelin Aguilar · Agente de seguros en Florida y Texas</title>
 <meta name="description" content="Planes médicos con subsidio, dental y visión en Florida y Texas. Maydelin Aguilar te ayuda en español a encontrar el plan que te cubre y a ver si calificas para ayuda del gobierno.">
-<meta name="theme-color" content="#060B1C">
+<meta name="theme-color" content="#0F2A44">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Maydelin Aguilar · Agente de seguros en Florida y Texas">
 <meta property="og:description" content="Planes médicos con subsidio, dental y visión. Te explico todo en español y vemos juntos si calificas.">
 <meta property="og:image" content="assets/img/og.jpg">
 <meta property="og:locale" content="es_US">
-<link rel="preload" href="assets/fonts/space-grotesk.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="assets/fonts/instrument-serif-italic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/montserrat.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/img/hero.webp" as="image" type="image/webp" fetchpriority="high">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='18' fill='%23060B1C'/%3E%3Ctext x='32' y='42' font-family='Georgia' font-style='italic' font-size='30' fill='%23C9A24A' text-anchor='middle'%3EM%3C/text%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230F2A44'/%3E%3Ctext x='32' y='43' font-family='Arial' font-weight='700' font-size='30' fill='%23C9A24A' text-anchor='middle'%3EMA%3C/text%3E%3C/svg%3E">
 <link rel="stylesheet" href="styles.css">
-<script>document.documentElement.classList.add('js');</script>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"InsuranceAgency","name":"Maydelin Aguilar · Agente de seguros","telephone":"+1-813-784-0087","areaServed":["Florida","Texas"],"address":{"@type":"PostalAddress","addressLocality":"Tampa","addressRegion":"FL","addressCountry":"US"},"availableLanguage":["es","en"],"knowsAbout":["Planes de salud","Seguro dental","Seguro de visión"]}
 </script>
@@ -24,167 +23,210 @@
 <body>
 <a class="skip" href="#contenido">Saltar al contenido</a>
 
-<!-- Menú flotante en píldora -->
 <header class="nav" data-nav>
-  <a href="#inicio" class="nav__brand">maydelin<span>_</span>aguilar</a>
-  <nav class="nav__links" aria-label="Secciones">
-    <a href="#servicios">Servicios</a>
-    <a href="#como-trabajo">Cómo trabajo</a>
-    <a href="#preguntas">Preguntas</a>
-  </nav>
-  <a class="pill pill--sm" href="https://wa.me/18137840087?text=Hola%20Maydelin%2C%20vi%20tu%20p%C3%A1gina%20y%20quiero%20informaci%C3%B3n%20sobre%20un%20plan." target="_blank" rel="noopener">
-    Escríbeme <span class="pill__ico" aria-hidden="true"><svg class="ico"><use href="#wa"/></svg></span>
-  </a>
+  <div class="wrap nav__in">
+    <a href="#inicio" class="brand" aria-label="Maydelin Aguilar, inicio">
+      <span class="brand__mark" aria-hidden="true">MA</span>
+      <span class="brand__txt"><b>Maydelin Aguilar</b><small>Agente de seguros</small></span>
+    </a>
+    <nav class="nav__links" aria-label="Secciones">
+      <a href="#servicios">Servicios</a>
+      <a href="#como-trabajo">Cómo trabajo</a>
+      <a href="#videos">Videos</a>
+      <a href="#preguntas">Preguntas</a>
+    </nav>
+    <a class="btn btn--gold btn--sm" href="https://wa.me/18137840087?text=Hola%20Maydelin%2C%20vi%20tu%20p%C3%A1gina%20y%20quiero%20informaci%C3%B3n%20sobre%20un%20plan." target="_blank" rel="noopener" data-wa>
+      <svg class="ico" aria-hidden="true"><use href="#wa"/></svg><span>Escríbeme</span>
+    </a>
+  </div>
 </header>
 
 <main id="contenido">
 
-<!-- HERO: tarjeta grande con fondo líquido animado -->
+<!-- HERO -->
 <section class="hero" id="inicio">
-  <div class="hero__card" data-hero-card>
-    <canvas class="hero__fluid" data-fluid aria-hidden="true"></canvas>
-    <div class="hero__grain" aria-hidden="true"></div>
-
-    <div class="hero__grid">
-      <div class="hero__copy">
-        <p class="badge" data-in><b>Florida y Texas</b> Agente de seguros · Atención en español</p>
-        <h1 class="hero__title">
-          <span class="ln"><span>La tranquilidad</span></span>
-          <span class="ln"><span>de tu familia</span></span>
-          <span class="ln"><span><i>no se improvisa.</i></span></span>
-        </h1>
-        <p class="hero__lead" data-in>Soy Maydelin Aguilar. Te ayudo a encontrar el plan de salud, dental o visión que de verdad te sirve, y vemos juntos si calificas para ayuda del gobierno.</p>
-        <ul class="hero__checks" data-in>
-          <li>Salud con subsidio</li><li>Dental y visión</li><li>Sin compromiso</li>
-        </ul>
+  <div class="wrap hero__grid">
+    <div class="hero__copy">
+      <p class="eyebrow" data-hero="1"><span class="dot" aria-hidden="true"></span>Agente de seguros en Florida y Texas</p>
+      <h1 class="hero__title" data-split>
+        <span class="ln"><span>La tranquilidad</span></span>
+        <span class="ln"><span>de tu familia</span></span>
+        <span class="ln"><span>no se <em>improvisa</em>.</span></span>
+      </h1>
+      <p class="hero__lead" data-hero="2">Soy Maydelin Aguilar. Te ayudo a encontrar el plan de salud, dental o visión que de verdad te sirve, te explico todo en español y revisamos juntos si calificas para ayuda del gobierno.</p>
+      <div class="hero__cta" data-hero="3">
+        <a class="btn btn--gold" href="https://wa.me/18137840087?text=Hola%20Maydelin%2C%20quiero%20ver%20si%20califico%20para%20un%20plan%20m%C3%A9dico." target="_blank" rel="noopener" data-wa>
+          <svg class="ico" aria-hidden="true"><use href="#wa"/></svg><span>Escríbeme por WhatsApp</span>
+        </a>
+        <a class="btn btn--ghost" href="#como-trabajo">Ver cómo trabajo</a>
       </div>
+      <p class="hero__note" data-hero="4"><a href="tel:+18137840087">(813) 784-0087</a> · Atención en español</p>
+    </div>
 
-      <aside class="glass hero__panel" data-in>
-        <figure class="hero__photo">
-          <picture><source srcset="assets/img/hero.webp" type="image/webp"><img src="assets/img/hero.jpg" width="1080" height="1300" alt="Maydelin Aguilar en el downtown de Tampa" fetchpriority="high"></picture>
-          <figcaption><span class="live" aria-hidden="true"></span>Aquí en Tampa</figcaption>
-        </figure>
-        <div class="hero__panel-body">
-          <p class="hero__panel-title">Hablemos de tu plan</p>
-          <p class="hero__panel-sub">Te respondo por WhatsApp y lo vemos en una llamada corta.</p>
-          <a class="pill pill--full" href="https://wa.me/18137840087?text=Hola%20Maydelin%2C%20quiero%20ver%20si%20califico%20para%20un%20plan%20m%C3%A9dico." target="_blank" rel="noopener">
-            Escríbeme por WhatsApp <span class="pill__ico" aria-hidden="true"><svg class="ico"><use href="#wa"/></svg></span>
-          </a>
-          <a class="hero__tel" href="tel:+18137840087">(813) 784-0087</a>
-        </div>
-      </aside>
+    <div class="hero__media">
+      <figure class="hero__photo" data-reveal-photo>
+        <picture>
+          <source srcset="assets/img/hero.webp" type="image/webp">
+          <img src="assets/img/hero.jpg" width="960" height="1156" alt="Maydelin Aguilar en el downtown de Tampa" fetchpriority="high">
+        </picture>
+      </figure>
+      <div class="chip chip--place" data-float="1">
+        <svg class="ico" aria-hidden="true"><use href="#pin"/></svg> Aquí en Tampa
+      </div>
+      <div class="card-float" data-float="2">
+        <svg class="ico ico--check" aria-hidden="true"><use href="#check"/></svg>
+        <p><b>Tus doctores en la red</b><span>Lo revisamos antes de que elijas.</span></p>
+      </div>
     </div>
   </div>
 </section>
 
-<!-- Franja con palabras que alternan letra -->
-<div class="marquee" aria-hidden="true">
-  <div class="marquee__track" data-marquee>
-    <span>Salud con subsidio</span><b>✦</b><i>dental</i><b>✦</b><span>Visión</span><b>✦</b><i>en español</i><b>✦</b><span>Florida</span><b>✦</b><i>y Texas</i><b>✦</b><span>Tus doctores</span><b>✦</b><i>en la red</i><b>✦</b>
-    <span>Salud con subsidio</span><b>✦</b><i>dental</i><b>✦</b><span>Visión</span><b>✦</b><i>en español</i><b>✦</b><span>Florida</span><b>✦</b><i>y Texas</i><b>✦</b><span>Tus doctores</span><b>✦</b><i>en la red</i><b>✦</b>
+<!-- MARQUEE -->
+<div class="ticker" aria-hidden="true">
+  <div class="ticker__track">
+    <span>Planes médicos con subsidio</span><i></i><span>Dental</span><i></i><span>Visión</span><i></i><span>Florida y Texas</span><i></i><span>Todo en español</span><i></i><span>Por WhatsApp o llamada</span><i></i>
+    <span>Planes médicos con subsidio</span><i></i><span>Dental</span><i></i><span>Visión</span><i></i><span>Florida y Texas</span><i></i><span>Todo en español</span><i></i><span>Por WhatsApp o llamada</span><i></i>
   </div>
 </div>
 
-<!-- SERVICIOS: bento -->
+<!-- SERVICIOS -->
 <section class="sec" id="servicios">
   <div class="wrap">
-    <p class="eyebrow" data-in>Lo que hago</p>
-    <h2 class="h2" data-in>Tu seguro, <i>sin enredos.</i></h2>
+    <div class="sec__head" data-reveal>
+      <p class="eyebrow">Servicios</p>
+      <h2>Lo que puedo hacer por ti</h2>
+      <p class="sec__lead">Trabajo con planes de salud, dental y visión para personas y familias en Florida y Texas.</p>
+    </div>
 
-    <div class="bento" data-bento>
-      <article class="tile tile--photo tile--tall">
-        <picture><source srcset="assets/img/salud.webp" type="image/webp"><img src="assets/img/salud.jpg" width="900" height="1083" alt="Maydelin Aguilar en el downtown de Tampa" loading="lazy"></picture>
-        <div class="tile__over">
-          <span class="num">01</span>
-          <h3>Planes médicos con subsidio</h3>
-          <p>Vemos si calificas para la ayuda del gobierno según tu hogar y tus ingresos, y comparamos opciones hasta dar con tu plan.</p>
-          <a class="arrow-link" href="https://wa.me/18137840087?text=Hola%20Maydelin%2C%20quiero%20ver%20si%20califico%20para%20un%20plan%20m%C3%A9dico%20con%20subsidio." target="_blank" rel="noopener">Ver si califico <span aria-hidden="true">↗</span></a>
-        </div>
+    <div class="services">
+      <article class="svc svc--main" data-reveal>
+        <div class="svc__icon" aria-hidden="true"><svg class="ico"><use href="#heart"/></svg></div>
+        <h3>Planes médicos con subsidio</h3>
+        <p>Vemos si calificas para la ayuda del gobierno según tu hogar y tus ingresos, y comparamos opciones hasta dar con el plan que cubre lo que tú necesitas.</p>
+        <ul class="ticks">
+          <li><svg class="ico" aria-hidden="true"><use href="#check"/></svg>Para ti solo o para toda la familia</li>
+          <li><svg class="ico" aria-hidden="true"><use href="#check"/></svg>Si trabajas por tu cuenta o no tienes seguro de empresa</li>
+          <li><svg class="ico" aria-hidden="true"><use href="#check"/></svg>Si ya tienes plan y quieres saber si te sigue sirviendo</li>
+        </ul>
+        <a class="link" href="https://wa.me/18137840087?text=Hola%20Maydelin%2C%20quiero%20ver%20si%20califico%20para%20un%20plan%20m%C3%A9dico%20con%20subsidio." target="_blank" rel="noopener" data-wa>Ver si califico <span aria-hidden="true">→</span></a>
       </article>
-      <article class="tile tile--hover-gold">
-        <span class="num">02</span>
+
+      <article class="svc" data-reveal>
+        <div class="svc__icon" aria-hidden="true"><svg class="ico"><use href="#tooth"/></svg></div>
         <h3>Dental</h3>
-        <p>¿Te duele una muela y no tienes dental? Lo puedes tener aparte de tu plan médico.</p>
+        <p>¿Te duele una muela y no tienes dental? Hay planes dentales que puedes tener aparte de tu plan médico.</p>
+        <a class="link" href="https://wa.me/18137840087?text=Hola%20Maydelin%2C%20me%20interesa%20un%20plan%20dental." target="_blank" rel="noopener" data-wa>Preguntar por dental <span aria-hidden="true">→</span></a>
       </article>
-      <article class="tile tile--hover-blue">
-        <span class="num">03</span>
+
+      <article class="svc" data-reveal>
+        <div class="svc__icon" aria-hidden="true"><svg class="ico"><use href="#eye"/></svg></div>
         <h3>Visión</h3>
-        <p>Exámenes de la vista y lentes. Con tu plan o por separado.</p>
+        <p>Para tus exámenes de la vista y tus lentes. Lo sumamos a tu plan o lo tienes por separado.</p>
+        <a class="link" href="https://wa.me/18137840087?text=Hola%20Maydelin%2C%20me%20interesa%20un%20plan%20de%20visi%C3%B3n." target="_blank" rel="noopener" data-wa>Preguntar por visión <span aria-hidden="true">→</span></a>
       </article>
-      <article class="tile tile--photo">
-        <picture><source srcset="assets/img/dental.webp" type="image/webp"><img src="assets/img/dental.jpg" width="900" height="1083" alt="Maydelin Aguilar junto a las fuentes del downtown de Tampa" loading="lazy"></picture>
-        <div class="tile__over tile__over--min"><h3>Tus doctores <i>en la red</i></h3><p>Lo revisamos antes de que elijas.</p></div>
-      </article>
-      <article class="tile tile--hover-gold">
-        <span class="num">04</span>
-        <h3>Si trabajas por tu cuenta</h3>
-        <p>Sin seguro de empresa, te oriento yo.</p>
-      </article>
-      <article class="tile tile--hover-blue tile--wide">
-        <span class="num">05</span>
-        <h3>Ya tienes plan y no sabes qué cubre</h3>
-        <p>Lo revisamos juntos y vemos si te sigue sirviendo este año.</p>
-      </article>
-      <a class="tile tile--cta tile--wide" href="https://wa.me/18137840087?text=Hola%20Maydelin%2C%20vi%20tu%20p%C3%A1gina%20y%20quiero%20ver%20mis%20opciones." target="_blank" rel="noopener">
-        <h3>¿No sabes cuál es tu caso? <i>Escríbeme.</i></h3>
-        <p>Te respondo por WhatsApp y lo vemos juntos.</p>
-        <span class="tile__arrow" aria-hidden="true">↗</span>
-      </a>
     </div>
+
+    <p class="band" data-reveal>
+      <svg class="ico" aria-hidden="true"><use href="#check"/></svg>
+      Antes de elegir, revisamos que tus doctores de siempre estén dentro de la red del plan.
+    </p>
   </div>
 </section>
 
-<!-- CÓMO TRABAJO: fotos en abanico 3D + pasos -->
-<section class="sec sec--how" id="como-trabajo">
-  <div class="wrap how">
-    <div class="stack" data-stack aria-hidden="true">
-      <figure class="stack__card s1"><picture><source srcset="assets/img/vision.webp" type="image/webp"><img src="assets/img/vision.jpg" alt="" loading="lazy"></picture></figure>
-      <figure class="stack__card s2"><picture><source srcset="assets/img/cita.webp" type="image/webp"><img src="assets/img/cita.jpg" alt="" loading="lazy"></picture></figure>
-      <figure class="stack__card s3"><picture><source srcset="assets/img/para-ti.webp" type="image/webp"><img src="assets/img/para-ti.jpg" alt="" loading="lazy"></picture>
-        <figcaption><span class="live"></span>Llamada de 10 minutos</figcaption></figure>
-    </div>
-    <div class="how__copy">
-      <p class="eyebrow" data-in>Cómo trabajo</p>
-      <h2 class="h2" data-in>Corto, claro y <i>en una llamada.</i></h2>
-      <p class="lead" data-in>Elegir plan médico por tu cuenta puede ser un laberinto. Conmigo se resuelve en unos 10 minutos.</p>
-      <ol class="steps">
-        <li class="glass step" data-in><span class="step__n">01</span><div><h3>Me escribes</h3><p>Por WhatsApp, con tus dudas como las tengas.</p></div></li>
-        <li class="glass step" data-in><span class="step__n">02</span><div><h3>Revisamos tu caso</h3><p>Tu hogar, tus ingresos aproximados y tus doctores.</p></div></li>
-        <li class="glass step" data-in><span class="step__n">03</span><div><h3>Eliges con todo claro</h3><p>Te explico qué cubre y qué no. Decides tú, sin presión.</p></div></li>
-      </ol>
-    </div>
+<!-- CITA -->
+<section class="quote">
+  <div class="wrap quote__grid">
+    <figure class="quote__photo" data-reveal>
+      <picture>
+        <source srcset="assets/img/asesoria.webp" type="image/webp">
+        <img src="assets/img/asesoria.jpg" width="900" height="800" alt="Maydelin Aguilar en el downtown de Tampa" loading="lazy">
+      </picture>
+    </figure>
+    <blockquote class="quote__txt" data-reveal>
+      <svg class="quote__mark" aria-hidden="true" viewBox="0 0 48 36"><path d="M0 36V21C0 9 6 2 18 0l2 5c-7 2-10 6-10 12h9v19H0zm27 0V21c0-12 6-19 18-21l2 5c-7 2-10 6-10 12h9v19H27z"/></svg>
+      <p>Mi trabajo no es venderte una póliza. Es encontrarte el plan exacto que cuide de ti y de tu familia.</p>
+      <footer>Maydelin Aguilar <span>Agente de seguros · Florida y Texas</span></footer>
+    </blockquote>
   </div>
 </section>
 
-<!-- FRASE -->
-<section class="sec sec--quote">
+<!-- COMO TRABAJO -->
+<section class="sec sec--navy" id="como-trabajo">
   <div class="wrap">
-    <p class="quote" data-words>Mi trabajo no es venderte una póliza. Es encontrarte <i>el plan exacto</i> que cuide de ti y de tu familia.</p>
-    <p class="quote__by" data-in>Maydelin Aguilar · Agente de seguros</p>
+    <div class="sec__head" data-reveal>
+      <p class="eyebrow eyebrow--light">Cómo trabajo</p>
+      <h2>Elegir plan médico no tiene que ser un laberinto</h2>
+      <p class="sec__lead">Se puede resolver en una llamada corta, de unos 10 minutos.</p>
+    </div>
+
+    <ol class="steps" data-steps>
+      <li class="step" data-reveal>
+        <span class="step__n">1</span>
+        <h3>Me escribes</h3>
+        <p>Por WhatsApp, con tus dudas como las tengas. No hace falta saber de seguros.</p>
+      </li>
+      <li class="step" data-reveal>
+        <span class="step__n">2</span>
+        <h3>Revisamos tu caso</h3>
+        <p>En una llamada vemos quiénes viven en tu hogar, tus ingresos aproximados y qué doctores usas.</p>
+      </li>
+      <li class="step" data-reveal>
+        <span class="step__n">3</span>
+        <h3>Eliges con todo claro</h3>
+        <p>Te explico qué cubre y qué no cada opción. La decisión es tuya, sin presión.</p>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<!-- PARA QUIEN -->
+<section class="sec sec--navy" id="para-ti">
+  <div class="wrap fit">
+    <div class="fit__copy">
+      <div class="sec__head sec__head--left" data-reveal>
+        <p class="eyebrow">¿Es para ti?</p>
+        <h2>Te puedo ayudar si…</h2>
+      </div>
+      <ul class="fit__list">
+        <li data-reveal><span class="fit__n">01</span><p>Llegaste a Tampa a echar pa'lante y no sabes por dónde empezar con el seguro médico.</p></li>
+        <li data-reveal><span class="fit__n">02</span><p>Trabajas por tu cuenta y no tienes seguro de empresa.</p></li>
+        <li data-reveal><span class="fit__n">03</span><p>Ya tienes plan, pero no tienes claro qué te cubre o si te sigue sirviendo este año.</p></li>
+        <li data-reveal><span class="fit__n">04</span><p>Solo necesitas dental o visión.</p></li>
+      </ul>
+    </div>
+    <figure class="fit__photo" data-reveal>
+      <picture>
+        <source srcset="assets/img/sobre-mi.webp" type="image/webp">
+        <img src="assets/img/sobre-mi.jpg" width="900" height="1083" alt="Maydelin Aguilar frente a la torre del downtown de Tampa" loading="lazy">
+      </picture>
+      <figcaption>Downtown Tampa</figcaption>
+    </figure>
   </div>
 </section>
 
 <!-- VIDEOS -->
-<section class="sec" id="videos">
+<section class="sec sec--cream" id="videos">
   <div class="wrap">
-    <p class="eyebrow" data-in>Videos</p>
-    <h2 class="h2" data-in>Te lo explico <i>en un minuto.</i></h2>
-    <div class="reels" data-reels>
-      <figure class="reel">
+    <div class="sec__head" data-reveal>
+      <p class="eyebrow">Videos</p>
+      <h2>Te lo explico en un minuto</h2>
+    </div>
+    <div class="reels">
+      <figure class="reel" data-reveal>
         <div class="reel__frame">
           <video preload="none" playsinline poster="assets/video/R01.jpg" src="assets/video/R01.mp4" aria-label="Video: una emergencia médica nunca avisa"></video>
           <button class="reel__play" type="button" aria-label="Reproducir video: una emergencia médica nunca avisa"><svg class="ico" aria-hidden="true"><use href="#play"/></svg></button>
         </div>
         <figcaption>Que una emergencia no se vuelva deuda</figcaption>
       </figure>
-      <figure class="reel">
+      <figure class="reel" data-reveal>
         <div class="reel__frame">
           <video preload="none" playsinline poster="assets/video/R07.jpg" src="assets/video/R07.mp4" aria-label="Video: tus doctores en la red"></video>
           <button class="reel__play" type="button" aria-label="Reproducir video: tus doctores en la red"><svg class="ico" aria-hidden="true"><use href="#play"/></svg></button>
         </div>
         <figcaption>Quédate con tus doctores de siempre</figcaption>
       </figure>
-      <figure class="reel">
+      <figure class="reel" data-reveal>
         <div class="reel__frame">
           <video preload="none" playsinline poster="assets/video/R10.jpg" src="assets/video/R10.mp4" aria-label="Video: tu plan médico en una llamada"></video>
           <button class="reel__play" type="button" aria-label="Reproducir video: tu plan médico en una llamada"><svg class="ico" aria-hidden="true"><use href="#play"/></svg></button>
@@ -197,56 +239,65 @@
 
 <!-- FAQ -->
 <section class="sec" id="preguntas">
-  <div class="wrap wrap--narrow">
-    <p class="eyebrow" data-in>Preguntas</p>
-    <h2 class="h2" data-in>Lo que más <i>me preguntan.</i></h2>
-    <div class="faq">
-      <details class="glass" data-in><summary><span class="num">01</span>¿Qué necesito para ver si califico para subsidio?</summary><p>Para empezar, saber cuántas personas viven en tu hogar, tu ingreso aproximado del año y tu código postal. Con eso vemos qué opciones tienes. Si calificas o no depende de tu caso.</p></details>
-      <details class="glass" data-in><summary><span class="num">02</span>¿En qué estados trabajas?</summary><p>En Florida y en Texas.</p></details>
-      <details class="glass" data-in><summary><span class="num">03</span>¿Me atiendes en español?</summary><p>Sí, todo el proceso. Te explico cada plan en tu idioma y sin palabras raras.</p></details>
-      <details class="glass" data-in><summary><span class="num">04</span>¿Puedo sacar solo dental o solo visión?</summary><p>Sí. Los puedes sumar a tu plan médico o tenerlos por separado.</p></details>
-      <details class="glass" data-in><summary><span class="num">05</span>Ya tengo un plan. ¿Me puedes ayudar igual?</summary><p>Claro. Revisamos qué te cubre, si tus doctores siguen en la red y si hay otra opción que te convenga más para este año.</p></details>
-      <details class="glass" data-in><summary><span class="num">06</span>¿Hay fechas para inscribirse?</summary><p>Sí. Los planes médicos tienen un periodo de inscripción cada año, y algunos cambios de vida, como mudarte, perder el seguro del trabajo, casarte o tener un bebé, pueden abrir un periodo especial. Escríbeme y vemos cómo está tu caso.</p></details>
+  <div class="wrap faq">
+    <div class="sec__head sec__head--left" data-reveal>
+      <p class="eyebrow">Preguntas</p>
+      <h2>Lo que más me preguntan</h2>
+      <p class="sec__lead">¿Tienes otra duda? Escríbeme y te respondo.</p>
+    </div>
+    <div class="faq__list">
+      <details data-reveal>
+        <summary>¿Qué necesito para ver si califico para subsidio?</summary>
+        <div class="faq__a"><p>Para empezar, saber cuántas personas viven en tu hogar, tu ingreso aproximado del año y tu código postal. Con eso vemos qué opciones tienes. Si calificas o no depende de tu caso.</p></div>
+      </details>
+      <details data-reveal>
+        <summary>¿En qué estados trabajas?</summary>
+        <div class="faq__a"><p>En Florida y en Texas.</p></div>
+      </details>
+      <details data-reveal>
+        <summary>¿Me atiendes en español?</summary>
+        <div class="faq__a"><p>Sí, todo el proceso. Te explico cada plan en tu idioma y sin palabras raras.</p></div>
+      </details>
+      <details data-reveal>
+        <summary>¿Puedo sacar solo dental o solo visión?</summary>
+        <div class="faq__a"><p>Sí. Los puedes sumar a tu plan médico o tenerlos por separado.</p></div>
+      </details>
+      <details data-reveal>
+        <summary>Ya tengo un plan. ¿Me puedes ayudar igual?</summary>
+        <div class="faq__a"><p>Claro. Revisamos qué te cubre, si tus doctores siguen en la red y si hay otra opción que te convenga más para este año.</p></div>
+      </details>
+      <details data-reveal>
+        <summary>¿Hay fechas para inscribirse?</summary>
+        <div class="faq__a"><p>Sí. Los planes médicos tienen un periodo de inscripción cada año, y algunos cambios de vida, como mudarte, perder el seguro del trabajo, casarte o tener un bebé, pueden abrir un periodo especial. Escríbeme y vemos cómo está tu caso.</p></div>
+      </details>
     </div>
   </div>
 </section>
 
-<!-- CIERRE -->
-<section class="sec sec--final" id="contacto">
-  <div class="wrap final">
-    <div class="final__copy">
-      <p class="eyebrow" data-in>Sin compromiso</p>
-      <h2 class="h2 h2--xl" data-in>Tu tranquilidad <i>empieza hoy.</i></h2>
-      <div class="me" data-in>
-        <picture><source srcset="assets/img/final.webp" type="image/webp"><img src="assets/img/final.jpg" width="1080" height="1300" alt="Maydelin Aguilar" loading="lazy"></picture>
-        <p>Hola, soy <b>Maydelin</b>. Ayudo a familias y a trabajadores independientes en Florida y Texas a encontrar su plan de salud, dental y visión, todo en español.</p>
-      </div>
-    </div>
-    <div class="glass final__card" data-in>
-      <p class="final__card-title">Escríbeme y vemos tu caso</p>
-      <ul class="final__list">
-        <li>Te respondo por WhatsApp</li>
-        <li>Revisamos si calificas para ayuda</li>
-        <li>Comparamos planes con tus doctores</li>
-      </ul>
-      <a class="pill pill--full pill--lg" href="https://wa.me/18137840087?text=Hola%20Maydelin%2C%20vi%20tu%20p%C3%A1gina%20y%20quiero%20que%20me%20ayudes%20con%20un%20plan." target="_blank" rel="noopener">
-        Escríbeme por WhatsApp <span class="pill__ico" aria-hidden="true"><svg class="ico"><use href="#wa"/></svg></span>
-      </a>
-      <a class="hero__tel" href="tel:+18137840087">o llámame al (813) 784-0087</a>
-    </div>
+<!-- CTA FINAL -->
+<section class="final" id="contacto">
+  <div class="wrap final__in" data-reveal>
+    <h2>Hablemos de tu plan</h2>
+    <p>Escríbeme y vemos juntos qué opciones tienes. Sin compromiso.</p>
+    <a class="btn btn--gold btn--lg" href="https://wa.me/18137840087?text=Hola%20Maydelin%2C%20vi%20tu%20p%C3%A1gina%20y%20quiero%20que%20me%20ayudes%20con%20un%20plan." target="_blank" rel="noopener" data-wa>
+      <svg class="ico" aria-hidden="true"><use href="#wa"/></svg><span>Escríbeme por WhatsApp</span>
+    </a>
+    <a class="final__tel" href="tel:+18137840087">o llámame al (813) 784-0087</a>
   </div>
 </section>
 </main>
 
 <footer class="foot">
-  <div class="wrap">
-    <p class="foot__word" aria-hidden="true" data-word>maydelin<span>_</span></p>
-    <div class="foot__row">
-      <span>© <span data-year>2026</span> Maydelin Aguilar · Agente de seguros · Florida y Texas</span>
-      <a href="tel:+18137840087">(813) 784-0087</a>
-      <span>Sitio hecho por Optilux</span>
+  <div class="wrap foot__in">
+    <div>
+      <b>Maydelin Aguilar</b>
+      <span>Agente de seguros · Florida y Texas</span>
     </div>
+    <a href="tel:+18137840087">(813) 784-0087</a>
+  </div>
+  <div class="wrap">
     <p class="foot__legal">La información de esta página es general y no sustituye una asesoría personal. La elegibilidad para subsidios y el costo y la cobertura de cada plan dependen de tu caso y de cada aseguradora. No se garantiza aprobación ni ahorro.</p>
+    <p class="foot__legal">© <span data-year>2026</span> Maydelin Aguilar. Sitio hecho por Optilux.</p>
   </div>
 </footer>
 
@@ -256,12 +307,14 @@
 
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
   <symbol id="wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.4-2.9c-.3-.4.3-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2s.2-1.1.1-1.2-.2-.2-.4-.3z"/></symbol>
+  <symbol id="check" viewBox="0 0 24 24"><circle cx="12" cy="12" r="11" fill="currentColor"/><path d="M7 12.5l3.2 3.2L17 9" stroke="#0F2A44" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="pin" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></symbol>
+  <symbol id="heart" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" d="M12 20s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7.2a4.3 4.3 0 0 1 7.5 2.6C19.5 15.4 12 20 12 20z"/><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M7.5 12.5h2.3l1.3-2.3 1.8 4 1.2-1.7h2.4"/></symbol>
+  <symbol id="tooth" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" d="M8 3.5c-2.6 0-4 2-4 4.6 0 2.4 1.2 3.6 1.6 6.1.4 2.6.8 6.3 2.4 6.3 1.4 0 1.5-4.5 4-4.5s2.6 4.5 4 4.5c1.6 0 2-3.7 2.4-6.3.4-2.5 1.6-3.7 1.6-6.1 0-2.6-1.4-4.6-4-4.6-1.8 0-2.6 1-4 1s-2.2-1-4-1z"/></symbol>
+  <symbol id="eye" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" d="M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12z"/><circle cx="12" cy="12" r="3.2" fill="none" stroke="currentColor" stroke-width="1.8"/></symbol>
   <symbol id="play" viewBox="0 0 24 24"><path fill="currentColor" d="M8 5.5v13l10.5-6.5z"/></symbol>
 </svg>
 
-<script src="assets/vendor/gsap.min.js" defer></script>
-<script src="assets/vendor/ScrollTrigger.min.js" defer></script>
-<script src="assets/vendor/lenis.min.js" defer></script>
 <script src="main.js" defer></script>
 </body>
 </html>
