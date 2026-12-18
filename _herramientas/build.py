@@ -12,7 +12,7 @@ os.makedirs(f'{OUT}/comun'); os.makedirs(f'{OUT}/crm'); os.makedirs(f'{OUT}/land
 PAGES = [('/', 'Inicio'), ('/paginaweb/', 'Páginas web'), ('/portafolio/', 'Planes y precios'), ('/bienvenida/', 'Clientes nuevos')]
 def links(cur, cls=''):
     return ''.join(f'<a{cls} href="{u}"' + (' aria-current="page"' if u == cur else '') + f'>{t}</a>' for u, t in PAGES)
-WA = 'https://wa.me/18133379672'
+WA = 'https://wa.me/18133379672?text=Hola%20Optilux%2C%20quiero%20impulsar%20mi%20negocio!'
 def footer(cur):
     return f'''
 <div class="sx-pie" role="navigation" aria-label="Sitio Optilux">
