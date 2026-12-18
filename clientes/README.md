@@ -1,6 +1,6 @@
 # Sitios de clientes
 
-Una carpeta por cliente. Cada una es un sitio estático (HTML, CSS y JS, sin build) y se publica en su propio proyecto de Vercel, no dentro de la web de Optilux (`clientes` está en `.vercelignore`).
+Una carpeta por cliente. Cada una es un sitio estático (HTML, CSS y JS, sin build) y se publica en su propio proyecto de Vercel, no dentro de la web de Optilux (en la web, `/clientes/...` redirige a la portada; ver `vercel.json`). No pongas `clientes` en `.vercelignore`: Vercel lo aplica también a los proyectos de cada cliente y quedan vacíos.
 
 | Cliente | Carpeta | Proyecto Vercel |
 |---|---|---|
