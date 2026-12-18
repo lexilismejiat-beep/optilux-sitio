@@ -15,3 +15,5 @@ Sitio estático unificado (HTML/CSS/JS a mano), armado el 16-dic-2026 a partir d
 - `_herramientas/build.py`: script que generó este sitio desde la copia original.
 
 Pendiente: 12 imágenes `paginaweb/img/modelos/*.webp` que la copia del 7-dic no capturó.
+
+- Meta Pixel: 1482941046594540 en todas las páginas (PageView + Contact al tocar WhatsApp).
