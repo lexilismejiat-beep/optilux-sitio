@@ -5,9 +5,9 @@ Sitio de servicios de YudaPro Cleaning (limpieza de casas, limpieza profunda, an
 ## Idiomas
 Español por defecto, inglés con el botón ES/EN o con `?lang=en` en el enlace (útil para los anuncios en inglés). Los textos en español están en `index.html`; los de inglés en el objeto `EN` de `main.js`.
 
-## Formulario de cotización
-- Con `CONFIG.endpoint` y `CONFIG.clave` vacíos (como está ahora), el botón abre un mensaje de texto al (813) 460-5402 con los datos del cliente.
-- Para que cada solicitud entre como prospecto al CRM, pon en `main.js` la URL de `/api/leads` del CRM y la clave de leads. Ojo: hoy ese endpoint guarda los prospectos en Ventas de Optilux, junto a los de la agencia; la nota lleva "Servicio: …" y el negocio "YudaPro Cleaning" para distinguirlos.
+## Cotizaciones por WhatsApp
+- No hay formulario. Todos los botones de cotizar, las tarjetas de servicio y la tarjeta final abren WhatsApp al (813) 460-5402 con un mensaje ya escrito, en el idioma de la página y con el servicio elegido.
+- El número está en `CONFIG.whatsapp` de `main.js` (solo dígitos, con el 1 de EE. UU.).
 
 ## Material
 - Fotos y video: los que mandó el cliente (Drive, carpeta "#2 YudaPro Cleaning"). La foto del lavabo está recortada para quitar a la persona del espejo. El inicio no lleva foto: usa el video del recorrido dentro de un celular.
